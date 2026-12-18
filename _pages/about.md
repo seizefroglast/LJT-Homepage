@@ -7,11 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD candidate at the HKUST NLP Group, Hong Kong University of Science and Technology. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024.
+I am a first-year PhD candidate at the HKUST NLP Group at the Hong Kong University of Science and Technology. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024.
 
 My research focuses on natural language processing and machine learning. My research interests include LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models (VLM), and LLM Truthfulness and Interpretability.
 
-I am supervised by Professor Junxian He, who also advised me during my undergraduate studies at SJTU.
+The HKUST NLP Group focuses on natural language processing research and is led by Professor Junxian He, my PhD supervisor, who also advised me during my undergraduate studies at SJTU.
 
 ## Academic Background
 
@@ -41,6 +41,8 @@ I am supervised by Professor Junxian He, who also advised me during my undergrad
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** — Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He. NeurIPS 2023.
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations** — Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He. NeurIPS 2023.
 
+Full publication list: [Publications](/publications/).
+
 ## Awards
 
 - Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
@@ -59,3 +61,5 @@ I am supervised by Professor Junxian He, who also advised me during my undergrad
 - GitHub: [Vicent0205](https://github.com/Vicent0205)
 - Google Scholar: [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
 - X (Twitter): [@junteng88716710](https://x.com/junteng88716710)
+
+For more details, see my [CV](/cv/).
