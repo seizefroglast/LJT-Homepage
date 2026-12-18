@@ -41,7 +41,7 @@ The HKUST NLP Group focuses on natural language processing research and is led b
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models** — Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He. NeurIPS 2023.
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations** — Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He. NeurIPS 2023.
 
-Full publication list: [Publications](/publications/).
+Full publication list: [Publications]({{ site.baseurl }}/publications/).
 
 ## Awards
 
@@ -62,4 +62,4 @@ Full publication list: [Publications](/publications/).
 - Google Scholar: [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
 - X (Twitter): [@junteng88716710](https://x.com/junteng88716710)
 
-For more details, see my [CV](/cv/).
+For more details, see my [CV]({{ site.baseurl }}/cv/).
